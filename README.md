@@ -1,68 +1,33 @@
-# 🏢 Real Estate Platform
+# Real Estate Platform
 
-A full-stack modern Real Estate Web Application built with **React**, **Vite**, **Express**, **Node.js**, **MongoDB**, and **Socket.io**.
+A full-stack real estate web application built with React, Vite, Express, Node.js, MongoDB, and Socket.io. It connects buyers, sellers, and administrators through property listings, real-time communication, and role-based access control.
 
----
+## Key Features
 
-## 🌟 Key Features
+• Property Search & Filtering — browse listings with real-time status updates.
 
-- 🔍 **Property Search & Filtering:** Browse properties with real-time status updates.
-- 💬 **Real-time Live Chat:** Connect buyers and sellers directly using `Socket.io`.
-- 🔐 **Role-based Authentication:** Custom flows for **Buyers**, **Sellers**, and **Admins**.
-- 📋 **Property Management:** Sellers can post, edit, update listing status (Available/Sold), and manage inquiries.
-- ❤️ **Wishlist & Inquiries:** Save favorite properties and submit inquiry messages directly to property owners.
-- ⚙️ **Admin Dashboard:** Platform monitoring, seller approvals, and user management.
+• Real-Time Chat — direct messaging between buyers and sellers, powered by Socket.io.
 
----
+• Role-Based Authentication — separate access and workflows for Buyers, Sellers, and Admins.
 
-## 🛠️ Technology Stack
+• Property Management — sellers can create, edit, and update listing status (Available/Sold) and manage inquiries.
 
-### **Frontend**
-- **React 19** with **Vite 8**
-- **TailwindCSS 4** & Custom Component Styling
-- **React Router 7**
-- **Axios** & **React Icons**
+• Wishlist & Inquiries — save favorite properties and send inquiry messages to owners.
 
-### **Backend**
-- **Node.js** & **Express 5**
-- **MongoDB** with **Mongoose 9**
-- **Socket.io 4** for real-time messaging
-- **Cloudinary** & **Multer** for image uploads
-- **JWT** (`jsonwebtoken`) & **bcryptjs** for security
+• Admin Dashboard — platform monitoring, seller approvals, and user management.
 
----
+## Technology Stack
 
-## 🚀 Quick Start Guide
+Frontend: React 19, Vite 8, TailwindCSS 4, React Router 7, Axios, React Icons.
 
-### 1. Clone the repository
-```bash
-git clone <repository-url>
-cd Real-Estate-Platoform
-```
+Backend: Node.js, Express 5, MongoDB with Mongoose 9, Socket.io 4, Cloudinary & Multer for image uploads, JWT & bcryptjs for authentication.
 
-### 2. Configure Backend Environment
-Create a `.env` file inside the `backend` directory with the following variables:
-```env
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret_key
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
-```
+## Getting Started
 
-### 3. Run Backend Server
-```bash
-cd backend
-npm install
-npm run dev
-```
+Clone the repository and open the project folder. In the backend directory, create a .env file with these variables: PORT, MONGO_URI, JWT_SECRET, CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, and CLOUDINARY_API_SECRET.
 
-### 4. Run Frontend App
-```bash
-cd frontend
-npm install
-npm run dev
-```
+Install and run the backend: from the backend folder, run npm install and then npm run dev.
 
-Open [http://localhost:5173](http://localhost:5173) in your browser.
+Install and run the frontend: from the frontend folder, run npm install and then npm run dev.
+
+The application will be available at http://localhost:5173.
